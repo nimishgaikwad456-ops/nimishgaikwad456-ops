@@ -16,8 +16,65 @@ I'm continuously learning, exploring new technologies, and building projects to 
 
 **Currently hyperfocused on:** Exploring VLSI design, Verilog HDL, FPGA development, and semiconductor technologies while building practical digital hardware projects.
 
-#### Signal
+## 🚀 Featured Projects
 
+### 1. FIR Filter Accelerator
+Designed a FIR Filter Accelerator using Verilog HDL and Python.
+
+🔗 [View Repository](https://github.com/nimishgaikwad456-ops/fir-accelerator)
+
+### 2. 32-bit RISC-V Processor
+Developed a baseline 32-bit RISC-V processor using Verilog HDL, exploring processor architecture and digital hardware design.
+
+🔗 [View Repository](https://github.com/nimishgaikwad456-ops/32-bit-RISC-V-Processor)
+
+### 3. Low-Power RISC-V Processor
+Exploring low-power processor architecture and hardware design through a RISC-V-based project.
+
+
+🔗 [View Repository](https://github.com/nimishgaikwad456-ops/Low-Power-RISC-V-Processor)
+
+---
+
+## 💻 Technical Skills
+
+### Hardware Description & Programming
+![Verilog](https://img.shields.io/badge/Verilog-00599C?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge)
+
+### Core Domains
+![VLSI](https://img.shields.io/badge/VLSI_Design-663399?style=for-the-badge)
+![RTL](https://img.shields.io/badge/RTL_Design-007ACC?style=for-the-badge)
+![Digital Design](https://img.shields.io/badge/Digital_Design-008080?style=for-the-badge)
+![FPGA](https://img.shields.io/badge/FPGA_Development-FF8C00?style=for-the-badge)
+![Processor Design](https://img.shields.io/badge/Processor_Design-2E8B57?style=for-the-badge)
+
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=nimishgaikwad456-ops&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
+
+---
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/nimishgaikwad456-ops">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="[YOUR_LINKEDIN_URL]">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
@@ -32,18 +89,7 @@ I'm continuously learning, exploring new technologies, and building projects to 
 </div>
 
 </details>
-
-#### Open tabs
-
-- `TAB 01` **[smith-chart-tool](https://github.com/nimishgaikwad456-ops/smith-chart-tool)**  
-  <sub>Python</sub>
-- `TAB 02` **[32-bit-RISC-V-Processor](https://github.com/nimishgaikwad456-ops/32-bit-RISC-V-Processor)** · Design and RTL simulation of a RISC-V processor using Verilog HDL and Xilinx Vivado.  
-  <sub>Verilog</sub>
-- `TAB 03` **[Low-Power-RISC-V-Processor](https://github.com/nimishgaikwad456-ops/Low-Power-RISC-V-Processor)** · Low-power 32-bit RISC-V processor design using Verilog HDL and Xilinx Vivado, featuring RTL implementation, simulation, and power analysis.  
-  <sub>Verilog</sub>
-
-- `TAB 04` **[uart-verilog](https://github.com/nimishgaikwad456-ops/uart-verilog)**  
-  <sub>Verilog</sub>
+⭐ **Thanks for visiting my profile! Feel free to explore my repositories and collaborate with me.**
 
 <p align="center">
 <picture>
