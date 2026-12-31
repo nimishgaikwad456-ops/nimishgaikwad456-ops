@@ -38,6 +38,11 @@ Exploring UART serial communication, RTL design, and digital hardware implementa
 
 🔗 [View Repository](https://github.com/nimishgaikwad456-ops/uart-verilog)
 ---
+   <!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 💻 Technical Skills
 
@@ -80,11 +85,6 @@ Exploring UART serial communication, RTL design, and digital hardware implementa
 </picture>
 </p>
 
-   <!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
 
 
