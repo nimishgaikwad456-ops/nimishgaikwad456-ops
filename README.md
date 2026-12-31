@@ -46,6 +46,11 @@ I'm continuously learning, exploring new technologies, and building projects to 
   <sub>Verilog</sub>
 - `TAB 03` **[Low-Power-RISC-V-Processor](https://github.com/nimishgaikwad456-ops/Low-Power-RISC-V-Processor)** · Low-power 32-bit RISC-V processor design using Verilog HDL and Xilinx Vivado, featuring RTL implementation, simulation, and power analysis.  
   <sub>Verilog</sub>
+  <!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 - `TAB 04` **[uart-verilog](https://github.com/nimishgaikwad456-ops/uart-verilog)**  
   <sub>Verilog</sub>
 
