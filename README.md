@@ -36,7 +36,8 @@ Exploring low-power processor architecture and hardware design through a RISC-V-
 ### 4. UART Design Using Verilog
 Exploring UART serial communication, RTL design, and digital hardware implementation using Verilog HDL.
 
-🔗 [View Repository](https://github.com/nimishgaikwad456-ops/uart-verilog)
+🔗 [View Repository]((https://github.com/nimishgaikwad456-ops/uart-verilog))
+
 ---
    <!-- Snake Game Repo View -->
 
