@@ -15,7 +15,7 @@ I enjoy designing and implementing digital systems using Verilog HDL, Python, an
 I'm continuously learning, exploring new technologies, and building projects to strengthen my skills in the semiconductor and VLSI domain.
 
 **Currently hyperfocused on:** Exploring VLSI design, Verilog HDL, FPGA development, and semiconductor technologies while building practical digital hardware projects.
-SIGNAL
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
