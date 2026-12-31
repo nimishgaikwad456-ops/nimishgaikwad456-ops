@@ -31,9 +31,12 @@ Developed a baseline 32-bit RISC-V processor using Verilog HDL, exploring proces
 ### 3. Low-Power RISC-V Processor
 Exploring low-power processor architecture and hardware design through a RISC-V-based project.
 
-
 🔗 [View Repository](https://github.com/nimishgaikwad456-ops/Low-Power-RISC-V-Processor)
 
+### 4. UART Design Using Verilog
+Exploring UART serial communication, RTL design, and digital hardware implementation using Verilog HDL.
+
+🔗 [View Repository](https://github.com/nimishgaikwad456-ops/uart-verilog)
 ---
 
 ## 💻 Technical Skills
@@ -56,11 +59,6 @@ Exploring low-power processor architecture and hardware design through a RISC-V-
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nimishgaikwad456-ops&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
 
 ---
 ## 🌐 Connect With Me
@@ -88,8 +86,7 @@ Exploring low-power processor architecture and hardware design through a RISC-V-
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
-</details>
-⭐ **Thanks for visiting my profile! Feel free to explore my repositories and collaborate with me.**
+
 
 <p align="center">
 <picture>
