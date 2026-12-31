@@ -15,7 +15,13 @@ I enjoy designing and implementing digital systems using Verilog HDL, Python, an
 I'm continuously learning, exploring new technologies, and building projects to strengthen my skills in the semiconductor and VLSI domain.
 
 **Currently hyperfocused on:** Exploring VLSI design, Verilog HDL, FPGA development, and semiconductor technologies while building practical digital hardware projects.
-
+SIGNAL
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="The last 365 days as a seismograph: 68 contributions on 4 active days. Longest streak 1 days, 0 stars, 0 followers, 1 years on GitHub. Languages: Verilog 85%, Python 15%, Tcl 0%." src="./assets/adhd-signal-light.svg" width="100%">
+</picture>
+</p>
 ## 🚀 Featured Projects
 
 ### 1. FIR Filter Accelerator
@@ -71,12 +77,7 @@ Exploring UART serial communication, RTL design, and digital hardware implementa
 </p>
 
 ---
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 68 contributions on 4 active days. Longest streak 1 days, 0 stars, 0 followers, 1 years on GitHub. Languages: Verilog 85%, Python 15%, Tcl 0%." src="./assets/adhd-signal-light.svg" width="100%">
-</picture>
-</p>
+
 
 
 
